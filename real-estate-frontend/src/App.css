@@ -1,0 +1,205 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f4f7fc;
+}
+
+/* Navbar */
+
+.navbar{
+    box-shadow:0 3px 10px rgba(0,0,0,.2);
+}
+
+.navbar-brand{
+    font-weight:bold;
+    font-size:24px;
+}
+
+/* Cards */
+
+.card{
+    border:none;
+    border-radius:15px;
+    overflow:hidden;
+    transition:.3s;
+}
+
+.card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 10px 20px rgba(0,0,0,.2);
+
+}
+
+.card img{
+
+    transition:.5s;
+
+}
+
+.card:hover img{
+
+    transform:scale(1.05);
+
+}
+
+.card-title{
+
+    font-weight:600;
+
+}
+
+/* Buttons */
+
+.btn{
+
+    border-radius:8px;
+
+}
+
+.btn-primary{
+
+    background:#0066ff;
+
+}
+
+.btn-success{
+
+    background:#28a745;
+
+}
+
+.btn-warning{
+
+    color:white;
+
+}
+
+/* Forms */
+
+input,
+textarea,
+select{
+
+    border-radius:10px !important;
+
+}
+
+.form-control:focus{
+
+    border-color:#0d6efd;
+
+    box-shadow:none;
+
+}
+
+/* Footer */
+
+footer{
+
+    margin-top:60px;
+
+    background:#212529;
+
+    color:white;
+
+    text-align:center;
+
+    padding:20px;
+
+}
+
+/* Property Details */
+
+.property-image{
+
+    width:100%;
+
+    height:450px;
+
+    object-fit:cover;
+
+    border-radius:15px;
+
+}
+
+/* Tables */
+
+table{
+
+    background:white;
+
+}
+
+.table img{
+
+    border-radius:8px;
+
+}
+
+/* Dashboard */
+
+.dashboard-title{
+
+    font-weight:bold;
+
+    margin-bottom:20px;
+
+}
+
+/* Filter */
+
+.filter-card{
+
+    background:white;
+
+    padding:20px;
+
+    border-radius:15px;
+
+    box-shadow:0 5px 10px rgba(0,0,0,.1);
+
+    margin-bottom:25px;
+
+}
+
+/* Login/Register */
+
+.auth-card{
+
+    margin-top:40px;
+
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+.card img{
+
+height:200px;
+
+}
+
+.property-image{
+
+height:250px;
+
+}
+
+.navbar-brand{
+
+font-size:20px;
+
+}
+
+}
