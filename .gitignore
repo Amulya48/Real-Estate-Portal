@@ -1,0 +1,17 @@
+
+# React
+**/node_modules/
+**/build/
+**/dist/
+
+# Java / Maven
+**/target/
+
+# Secrets
+**/.env
+**/.env.*
+
+# IDE and logs
+.idea/
+*.log
+.DS_Store
